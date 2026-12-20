@@ -1,6 +1,7 @@
 {
     "name": "git",
     "version": "1.0.0",
+    "license": "AGPL-3.0-only",
     "description": "Git repository hosting for Nextcloud",
     "scripts": {
         "dev": "webpack --config webpack.config.js --watch",
