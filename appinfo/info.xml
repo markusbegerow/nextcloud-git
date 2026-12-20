@@ -6,8 +6,8 @@
     <summary>Git repository hosting inside Nextcloud</summary>
     <description>Browse, create and manage bare git repositories directly in Nextcloud. Clone over HTTP with your Nextcloud credentials.</description>
     <version>1.0.0</version>
-    <licence>gpl</licence>
-    <author mail="kontakt@begerow-beratung.de">Markus Begerow</author>
+    <licence>agpl</licence>
+    <author mail="mail@markus-begerow.de">Markus Begerow</author>
     <namespace>Git</namespace>
     <category>tools</category>
     <bugs>https://github.com/markusbegerow/nextgit/issues</bugs>
